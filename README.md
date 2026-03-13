@@ -66,6 +66,12 @@ Further exploration of Deep Learning models and techniques is needed for this us
 
 `Tools_SuperSet_Modeling_pickles.zip` : Pickle files for tools and home improvement category
 
+# Steps to run the project
+1. Download the raw dataset from the below URL
+https://mcauleylab.ucsd.edu/public_datasets/data/amazon_v2/categoryFiles/Tools_and_Home_Improvement.json.gz
+2. Use the ipynb `DataCollection_Amazon_Review.ipynb` to convert raw json dataset to a CSV format
+3. Run the `Tools_SuperSet_Textmining_Modeling_Final.ipynb` for end to end cleaning, featuring engineering, EDA and modeling along with model evaluations and feature importance. 
+
 # Contact Information
 For inquiries or feedback, contact:
 
